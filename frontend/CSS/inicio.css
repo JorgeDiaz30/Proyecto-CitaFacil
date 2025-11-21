@@ -1,0 +1,448 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap');
+
+* {
+  margin: 0; /* Elimina márgenes por defecto */
+  padding: 0; /* Elimina padding por defecto */
+  box-sizing: border-box; /* Incluye padding y border dentro del ancho y alto */
+  font-family: "Montserrat", sans-serif; /* Fuente general de la página */
+}
+
+body {
+  max-width: 1200px; /* Limita el ancho total */
+  margin: 0 auto; /* centra la página */
+  overflow-x: hidden; /* Evita scroll horizontal */
+  background-color: #f9f9f9; /*Color de fondo de la página */
+  color: #333; /* Color de texto general */
+  line-height: 1.6; /* Espaciado entre líneas */
+}
+
+/* Header */
+header {
+  background-color: white; /* Fondo del header */
+  display: flex; /* Activa flexbox para alinear contenido */
+  justify-content:space-between; /* Espacia los elementos entre sí */
+  align-items: center; /* Centra vrticalmente los elementos */
+  padding: 1rem 2rem; /* Espacio interno arriba/abajo y lateral */
+  box-sizing: border-box; /* Asegura que padding no expanda el ancho */
+  color: #333; /* Color del texto por defecto del header */
+  flex-wrap: wrap; /* Permite que los elementos se acomoden en varias líneas si es necesario */
+  height: 80px; /* Altura del header */
+  gap: 1rem;   /* No queremos que se baje el h1 en pantallas grandes */
+  width: 100%; /* Ocupa todo el ancho disponible */
+  margin-left: 0; /* Quita márgenes negativos */
+}
+
+/*Titulo del header */
+header h1 {
+  font-size: 2rem; /* Tamaño de letra */
+  font-weight: 700; /* Grosor de la fuente */
+  letter-spacing: 2px; /* Espaciado entre letras */
+  color:#333; /* Color del texto */
+  text-transform: uppercase; /* Letras mayusculas */
+  animation: fadeInDown 1s ease; /* Animación al aparecer */
+  font-family:"Montserrat", sans-serif; /* Fuente especifica para el titulo */
+  margin-left: auto; /* Sin margen izquierda extra */;
+}
+
+/* Contenedores internos del header */
+.header-left, .header-right {
+  display: flex; /* Alinea elementos en fila */
+  gap: 1rem; /* Espacio entre botones o items */
+}
+.auth-title {
+  display: flex;  /* Mantiene los elementos en fila */
+  align-items: center;  /* Centrado vertical */
+  gap: 2rem;      /* Espacio entre botones y h1 */
+}
+
+.auth-title h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #3AB397;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0; /* quita márgenes que desalineen */
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.auth-title h1:hover {
+  transform: scale(1.05);
+}
+
+/* Botón de menú (sidebar) */ 
+.menu-btn {
+  font-size: 1.8rem; /* Tamaño del símbolo */
+  cursor: pointer; /* Cambia el cursor al pasar sobre el botón */
+  background: none; /* Sin fondo */
+  border: none; /* Sin borde */
+  color: 25, 25, 112; /* Color del botón (azul) */
+}
+
+/* Sidebar */
+.sidebar {
+  height: 100%; /* Ocupa todo el ancho de la pantalla */
+  width: 0; /* Inicialmente cerrado */
+  position: fixed; /* Fijo en pantalla */
+  top: 0; /* Arriba */
+  right: 0; /* A la derecha */
+  background-color: #3AB397; /* Fondo de la sidebar */
+  overflow-x: hidden; /* Evita scroll horizontal */
+  transition: 0.3s; /* Transición suave al abrir/cerrar */
+  padding-top: 60px; /* Espacio superior */
+  z-index: 1000; /* Se asegura que esté encima de otros elementos */
+}
+
+.sidebar a {
+  padding: 12px 14px; /* Espaciado interno de los links */
+  text-decoration: none; /* Sin subrayado */
+  font-size: 1.1rem; /* Tamaño de letra */
+  color: white; /* Color del texto */
+  display: block; /* Cada link ocupa toda la línea */
+  transition: 0.2s; /* Efecto suave al hover */
+}
+
+.sidebar a:hover {
+  background-color: rgba(255, 255, 255, 0.2); /* Fondo semitransparente al pasar el mouse */
+}
+
+.sidebar .closebtn {
+  position: absolute; /* Posición absoluta para colocarlo en esquina */
+  top: 20px; /* Distancia desde arriba */
+  right: 25px; /* Distancia desde la derecha */
+  font-size: 2rem; /* Tamaño del símbolo de cerrar */
+  cursor: pointer; /* Cambia el cursor al pasar sobre él */
+  color: white; /* Color del símbolo */
+}
+
+/* HERO SECTION */
+.hero {
+  position: relative; /* Para superponer elementos */
+  height: 400px; /* Altura del hero */
+  overflow: hidden; /* Oculta desbordes */
+  display: flex; /* Flex para centrar contenido */
+  align-content: center; /* Centrado vertical */
+  justify-content: center; /* Centrado horizontal */
+  color: white; /* Color del texto */
+  text-align: center; /* Texto centrado */
+}
+
+/* Slider de imágenes */
+.hero .slider {
+    position: absolute; /* Posicionamiento absoluto para fondo */
+    top: 0; /* Arriba */
+    left: 0; /* Izquierda */
+    width: 100%; /* Ocupa todo el ancho */
+    height: 100%; /* Ocupa todo el alto */
+    z-index: 1; /* Detrás del contenido */
+}
+
+.hero .slides {
+    display: flex; /* Coloca imágenes en fila */
+    width: 100%; /* Ocupa todo el ancho */
+    height: 100%; /* Ocupa todo el alto */
+    transition: transform 1s ease-in-out; /* Transición suave al cambiar slide */
+}
+
+.hero .slides img {
+    flex: 0 0 100%; /* Cada imagen ocupa 100% del ancho */
+    height: 100%; /* Ocupa todo el alto del slider */
+    object-fit: cover; /* Ajusta la imagen sin deformarla */
+}
+
+/* Contenido sobre el slider */
+.hero-content {
+    position: relative; /* Para superponer */
+    z-index: 2; /* Encima del slider */
+    background: rgba(0, 0, 0, 0.1); /* Fondo semitransparente */
+    padding: 20px 30px; /* Espaciado interno */
+    border-radius: 12px; /* Bordes redondeados */
+    display: inline-block; /* Ajusta al tamaño del contenido */
+    margin: 0 auto; /* Centra horizontalmente */
+    margin-top: 180px; /* Separación desde la parte superior */
+    animation: fadeInDown 1s ease; /* Animación al aparecer */
+    text-align: center; /* Centrado de texto */
+}
+
+.hero-content h2, .hero-content p {
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.7); /* Sombra de texto para mejor visibilidad */
+}
+
+/* Overlay sobre el hero */
+.hero::after {
+    content: ""; /* Elemento vacío */
+    position: absolute; /* Posición absoluta */
+    top: 0; /* Arriba */
+    left: 0; /* Izquierda */
+    width: 100%; /* Ancho total */
+    height: 100%; /* Alto total */
+    background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.4)); /* Degradado de sombra */
+    z-index: 1; /* Debajo del contenido */
+}
+
+/* Logo pequeño dentro del hero */
+.hero-logo {
+  max-width: 90px; /* Tamaño máximo */
+  margin-bottom: 15px; /* Separación inferior */
+  filter: drop-shadow(0 3px rgba(0, 0, 0, 0.90));
+  transition: transform 0.3s ease;
+}
+
+.hero-logo:hover {
+  transform: scale(1.05);
+}
+
+.hero h2 {
+  font-size: 2rem; /* Tamaño del subtítulo */
+  margin-bottom: 10px; /* Separación inferior */
+}
+
+.hero p {
+  font-size: 1.5rem; /* Tamaño del párrafo */
+  margin-bottom: 20px; /* Separación inferior */
+  font-family: sans-serif; /* Fuente específica */
+  color: rgb(102, 205, 170); /* Color del texto */
+}
+
+/* Botones de autenticación */
+.auth-buttons {
+  display: flex; /* Botones en fila */
+  gap: 1rem; /* Separación entre botones */
+  cursor: pointer; /* Cursor puntero */
+}
+
+/* Estilos generales de botones */
+.btn {
+  padding: 0.6rem 1.2rem; /* Espaciado interno */
+  border-radius: 25px; /* Bordes redondeados */
+  font-size: 0.75rem; /* Tamaño de letra */
+  font-weight: 600; /* Grosor de la fuente */
+  text-decoration: none; /* Sin subrayado */
+  transition: all 0.4s ease; /* Transición suave */
+}
+
+/* Botón tipo outline */
+.btn-outline {
+  border: 1px solid #005baa; /* Borde azul */
+  color: #005baa; /* Texto azul */
+  background: transparent; /* Fondo transparente */
+}
+
+.btn-outline:hover {
+  background: #3AB397; /* Fondo verde al pasar mouse */
+  color: #fff; /* Texto blanco al pasar mouse */
+}
+
+/* Botón primario */
+.btn-primary {
+  background: #3AB397; /* Fondo verde */
+  color: #005baa; /* Texto azul */
+  border: 2px solid #005baa; /* Borde azul */
+}
+
+.btn-primary:hover {
+  background: white; /* Fondo blanco al pasar mouse */
+  border-color: #3AB397; /* Borde verde */
+}
+
+/* Botón principal */
+.btn-principal {
+  background-color: rgba(255, 255, 255, 0.6); /* Fondo semitransparente */
+  color: #3AB397; /* Texto verde */
+  border: none; /* Sin borde */
+  padding: 12px 25px; /* Espaciado interno */
+  border-radius: 25px; /* Bordes redondeados */
+  font-size: 1.2rem; /* Tamaño de letra */
+  cursor: pointer; /* Cursor puntero */
+  transition: 0.3s; /* Transición al pasar mouse */
+}
+
+.btn-principal:hover {
+  background-color: #e6e6e6; /* Fondo más claro al pasar mouse */
+}
+
+/* Beneficios */
+.beneficios {
+  padding: 50px 20px; /* Espacio interno */
+  text-align: center; /* Texto centrado */
+}
+
+.beneficios h2 {
+  color: rgb(205, 133, 63); /* Color del título */
+  margin-bottom: 30px; /* Separación inferior */
+  animation: fadeInDown 1s ease; /* Animación al aparecer */
+}
+
+.beneficios-grid {
+  display: grid; /* Usar grid para organizar beneficios */
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Columnas adaptables */
+  gap: 20px; /* Espacio entre items */
+}
+
+.beneficio {
+  background: white; /* Fondo de cada beneficio */
+  padding: 20px; /* Espaciado interno */
+  border-radius: 10px; /* Bordes redondeados */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* Sombra ligera */
+}
+
+.beneficio span {
+  font-size: 2rem; /* Tamaño de icono */
+  display: block; /* Bloque completo */
+  margin-bottom: 10px; /* Separación inferior */
+  color: #3AB397; /* Color verde */
+}
+
+/* Novedades */
+.novedades {
+  padding: 50px 20px; /* Espacio interno */
+  background-color: #f1f1f1; /* Fondo gris */
+  text-align: center; /* Texto centrado */
+}
+
+.novedades h2 {
+  color: rgb(0, 0, 0); /* Color del título */
+  margin-bottom: 30px; /* Separación inferior */
+}
+
+.novedades-grid {
+  display: grid; /* Grid para las tarjetas */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Columnas adaptables */
+  gap: 20px; /* Separación entre tarjetas */
+}
+
+.card {
+  background: white; /* Fondo de tarjeta */
+  padding: 20px; /* Espaciado interno */
+  border-radius: 10px; /* Bordes redondeados */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* Sombra ligera */
+}
+
+/* Logos institucionales */
+.logos-institucionales {
+  padding: 1px 20px; /* Espaciado interno */
+  text-align: center; /* Centrado */
+}
+
+.logos-institucionales h2 {
+  color: #3AB397; /* Color del título */
+  margin-block: 2%; /* Separación vertical */
+}
+
+.logos {
+  margin-top: 1px; /* Margen superior */
+  display: flex; /* Flexbox para los logos */
+  justify-content: center; /* Centrado horizontal */
+  align-items: center; /* Centrado vertical */
+  gap: 30px; /* Espacio entre logos */
+  flex-wrap: wrap; /* Que se ajusten en varias líneas si es necesario */
+}
+
+.logos img {
+  max-height: 115px; /* Altura máxima */
+}
+
+/* FOOTER */
+footer {
+  background-color: #3AB397; /* Fondo verde */
+  color: white; /* Color del texto */
+  text-align: center; /* Centrado */
+  padding: 20px 10px; /* Espaciado interno */
+  margin-top: 40px; /* Separación superior */
+}
+
+footer .footer-links {
+  margin: 10px 0; /* Margen superior e inferior */
+}
+
+footer .footer-links a {
+  color: white; /* Color del enlace */
+  text-decoration: none; /* Sin subrayado */
+  margin: 0 8px; /* Separación horizontal */
+}
+
+footer .redes {
+  margin-top: 10px; /* Margen superior */
+}
+
+footer .redes a {
+  color: white; /* Color del enlace */
+  margin: 0 10px; /* Separación horizontal */
+  text-decoration: none; /* Sin subrayado */
+  font-size: 1.1rem; /* Tamaño de letra */
+}
+
+/* RESPONSIVIDAD 📱 */
+@media (max-width: 768px) {
+  .auth-title h1 {
+    font-size: 2rem;    /* Reduce tamaño para que no se desborde */
+    white-space: nowrap;  /* Evita que el título se baje de línea */
+  }
+
+  header {
+    flex-wrap: wrap; /* Permite que los elementos se acomoden si no caben */
+    flex-direction: row; /* Alineación en fila */
+    justify-content: space-between; /* Espaciado entre elementos */
+  }
+
+  header h1 {
+    margin-left: 0;
+    width: 100%; /* Ocupa todo el ancho para centrar correctamente */
+    text-align: center;  /* Centra el texto */
+    font-size: 1.2rem;
+  }
+
+  .header-left, .header-right {
+    justify-content: center;  /* Centra los contenidos internos si es necesario */
+    width: 100%; /* Asegura que ocupen todo el ancho */
+  }
+
+  .hero h2 {
+    font-size: 1.6rem; /* Ajuste tamaño subtítulo */
+    color: rgb(0, 250, 154); /* Color de texto */
+  }
+
+  .hero p {
+    font-size: 1rem; /* Ajuste tamaño párrafo */
+    color: rgb(0, 139, 139); /* Color de texto */
+    text-decoration: solid; /* No tiene efecto real, se puede quitar */
+  }
+
+  .logos {
+    flex-direction: column; /* Logos en columna */
+    gap: 20px; /* Separación entre ellos */
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.2rem; /* Ajuste del tamaño del título */
+
+  }
+
+  .hero-logo {
+    height: 60px; /* Ajuste tamaño logo */
+  }
+
+  .btn-principal {
+    padding: 10px 20px; /* Ajuste tamaño botón */
+    font-size: 0.9rem; /* Tamaño de letra */
+  }
+
+  .beneficios-grid, .novedades-grid {
+    grid-template-columns: 1fr; /* Una columna en móviles */
+  }
+}
+
+/* ANIMACIONES */
+@keyframes fadeInDown {
+    from {
+        opacity: 0; /* Inicio invisible */
+        transform: translateY(-20px); /* Empieza desplazado hacia arriba */
+    }
+    to {
+        opacity: 1; /* Final visible */
+        transform: translateY(0); /* Termina en su posición */
+    }
+}

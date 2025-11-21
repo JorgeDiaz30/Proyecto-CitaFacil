@@ -1,0 +1,374 @@
+/* Fuente */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap'); /* Importa la fuente Montserrat */
+
+/* RESET */
+* {
+  margin: 0; /* Elimina márgenes por defecto */
+  padding: 0; /* Elimina padding por defecto */
+  box-sizing: border-box; /* Incluye padding y border en ancho/alto */
+  font-family: "Montserrat", sans-serif; /* Fuente base */
+}
+
+/* BODY */
+body {
+  background: #f9f9f9; /* Color de fondo */
+  color: #333; /* Color de texto por defecto */
+  line-height: 1.5; /* Altura de línea */
+}
+
+/* ===== HEADER ===== */
+header {
+  background: white; /* Fondo blanco del header */
+  border-bottom: 2px solid #005baa; /* Línea inferior azul */
+  padding: 1rem 2rem; /* Espacio interno */
+}
+
+.top-bar {
+  display: flex; /* Flexbox para organizar elementos */
+  justify-content: space-between; /* Espacio entre logo y botones */
+  align-items: center; /* Centra verticalmente */
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 1rem 2rem;
+  background: white;
+  border-bottom: 2px solid #005baa;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center; /* Centra verticalmente */
+  gap: 10px;           /* Espacio entre logo y texto */
+}
+
+.logo-container img {
+  width: 100px;
+  max-width: 100%;
+  height: auto;
+}
+
+.logo-container h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #3AB397;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0;
+  text-shadow: 1px 1px 2px rgba(0,0,0, 0.8);
+  transition: transform 0.3s ease;
+}
+
+.logo-container h1:hover {
+  transform: scale(1.05);
+}
+
+.logo img {
+  width: 150px;
+  max-width: 100%;
+  height: auto; /* Altura del logo */
+}
+
+.auth-buttons {
+  display: flex; /* Botones en línea */
+  gap: 1rem; /* Separación entre botones */
+  flex-wrap: wrap;
+}
+
+/* BOTONES */
+.btn {
+  padding: 0.6rem 1.2rem; /* Espacio interno */
+  border-radius: 25px; /* Bordes redondeados */
+  font-size: 0.85rem; /* Tamaño del texto */
+  font-weight: 600; /* Grosor del texto */
+  text-decoration: none; /* Sin subrayado */
+  transition: all 0.3s ease; /* Suaviza cambios al hover */
+}
+
+.btn-outline {
+  border: 1.5px solid #005baa; /* Borde azul */
+  color: #005baa; /* Texto azul */
+  background: transparent; /* Fondo transparente */
+}
+
+.btn-outline:hover {
+  background: #3AB397; /* Fondo verde al pasar mouse */
+  color: #fff; /* Texto blanco al pasar mouse */
+  border-color: #3AB397;
+}
+
+.btn-primary {
+  background: #3AB397; /* Fondo verde */
+  color: #005baa; /* Texto azul */
+  border: 1.5px solid #005baa; /* Borde azul */
+}
+
+.btn-primary:hover {
+  background: white; /* Fondo blanco al pasar mouse */
+  border-color: #3AB397; /* Borde verde al pasar mouse */
+}
+
+/* ===== NAVBAR ===== */
+nav {
+  background: #fff; /* Fondo blanco */
+  border-bottom: 1px solid #ddd; /* Línea inferior gris */
+}
+
+nav ul {
+  list-style: none; /* Quita viñetas */
+  display: flex; /* Flexbox para los elementos */
+  justify-content: center; /* Centrado horizontal */
+  gap: 2rem; /* Espacio entre enlaces */
+  padding: 0.8rem 0; /* Espacio arriba y abajo */
+  flex-wrap: wrap;
+}
+
+nav ul li a {
+  color: #005baa; /* Color azul */
+  font-weight: 600; /* Texto más grueso */
+  text-decoration: none; /* Sin subrayado */
+  transition: color 0.3s; /* Suaviza cambio de color */
+}
+
+nav ul li a:hover {
+  color: #ff6600; /* Cambia a naranja al pasar mouse */
+}
+
+/* ===== FORMULARIO ===== */
+.form-citas {
+  max-width: 600px; /* Ancho máximo */
+  background: #fff; /* Fondo blanco */
+  margin: 2rem auto; /* Centrado horizontal con separación vertical */
+  padding: 2rem; /* Espacio interno */
+  border-radius: 12px; /* Bordes redondeados */
+  box-shadow: 0 4px 12px rgba(0,0,0, 0.7); /* Sombra */
+}
+
+.form-citas h2 {
+  font-family: cursive; /* Fuente cursiva */
+  margin-bottom: 1rem; /* Espacio inferior */
+  color: black; /* Color del título */
+  text-align: center; /* Centrado */
+  box-shadow: 1px 1px 12px rgba(10,10,10, 0.7);
+  border-radius: 30px;
+  background: #d1eaff;
+}
+
+.form-group {
+  margin-bottom: 1.2rem; /* Separación inferior entre inputs */
+  display: flex; /* Flexbox */
+  flex-direction: column; /* En columna */
+}
+
+.form-group label {
+  font-weight: 600; /* Negrita */
+  margin-bottom: 0.4rem; /* Espacio inferior */
+  color: rgb(70, 130, 180); /* Color azul */
+}
+
+.form-group select,
+.form-group input {
+  padding: 0.6rem 1rem; /* Espacio interno */
+  border: 1px solid #ccc; /* Borde gris claro */
+  border-radius: 6px; /* Bordes redondeados */
+  font-size: 1rem; /* Tamaño del texto */
+  background: #fff; /* Fondo blanco */
+  transition: border 0.3s ease, box-shadow 0.3s ease; /* Animación al enfocar */
+}
+
+.form-group select:focus,
+.form-group input:focus {
+  border-color: #005baa; /* Borde azul al enfocar */
+  box-shadow: 0 0 4px rgba(0,91,170,0.4); /* Sombra suave al enfocar */
+  outline: none; /* Quita el contorno por defecto */
+}
+
+/* BOTÓN BUSCAR */
+.btn-buscar {
+  background: #3AB397; /* Fondo verde */
+  color: white; /* Texto blanco */
+  padding: 0.8rem; /* Espacio interno */
+  border: none; /* Sin borde */
+  border-radius: 25px; /* Bordes redondeados */
+  font-size: 1rem; /* Tamaño del texto */
+  font-weight: 600; /* Negrita */
+  cursor: pointer; /* Cursor puntero */
+  transition: all 0.3s ease; /* Animación suave */
+  width: 100%; /* Ocupa todo el ancho */
+}
+
+.btn-buscar:hover {
+  background: #003f73; /* Fondo azul oscuro al pasar mouse */
+  transform: translateY(-2px); /* Levanta ligeramente el botón */
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: linear-gradient(5deg, #3AB399, #7ccbb4); /* Gradiente de fondo */
+  color: rgb(0, 0, 0); /* Color de texto negro */
+  padding: 2rem; /* Espacio interno */
+  margin-top: 2rem; /* Separación superior */
+}
+
+.footer-content {
+  display: grid; /* Grid layout */
+  grid-template-columns: 1fr 1fr 1fr; /* Tres columnas iguales */
+  gap: 2rem; /* Espacio entre columnas */
+}
+
+.footer-content h4 {
+  margin-bottom: 1rem; /* Separación inferior */
+  font-size: 1.1rem; /* Tamaño del texto */
+}
+
+.footer-content ul {
+  list-style: none; /* Quita viñetas */
+}
+
+.footer-content ul li {
+  margin-bottom: 0.5rem; /* Espacio inferior */
+}
+
+.footer-content ul li a {
+  color: white; /* Color blanco */
+  text-decoration: none; /* Sin subrayado */
+  transition: color 0.3s; /* Animación suave */
+}
+
+.footer-content ul li a:hover {
+  color: #ffcc00; /* Cambia a amarillo al pasar mouse */
+}
+
+.footer-logos {
+  display: flex; /* Flexbox para logos */
+  gap: 1.5rem; /* Espacio entre logos */
+  margin-top: 2rem; /* Separación superior */
+  justify-content: center; /* Centrado horizontal */
+  background-color: whitesmoke; /* Fondo gris claro */
+}
+
+.footer-logos img {
+  height: 100px; /* Altura de los logos */
+}
+
+.footer-bottom {
+  margin-top: 2rem; /* Separación superior */
+  text-align: center; /* Centrado */
+  font-size: 0.85rem; /* Tamaño de texto pequeño */
+  border-top: 1px solid rgba(255,255,255,0.3); /* Línea superior */
+  padding-top: 1rem; /* Espacio entre línea y texto */
+}
+
+.modal {
+  display: none; /* Oculto por defecto */
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5); /* Fondo oscuro semitransparente */
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 400px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.modal-content h3 {
+  color: #005baa;
+  margin-bottom: 15px;
+}
+
+.modal-content p {
+  font-size: 14px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.modal-content .btn {
+  padding: 0.6rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+}
+
+/* ===== RESPONSIVE TABLETS ===== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  nav ul {
+    flex-direction: column; /* En columna en tablets */
+    gap: 1rem; /* Reduce espacio entre enlaces */
+    align-items: center; /* Centrado horizontal */
+  }
+
+  .logo img {
+    width: 120px;
+  }
+
+  .logo h1, .logo + .header-left h1 {
+    font-size: 1.6rem;
+  }
+
+  .logo-container img {
+    width: 120px;
+  }
+
+  .logo-container h1 {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr; /* Una columna en tablets */
+  }
+
+  .form-citas {
+    margin: 1rem; /* Reduce margen */
+    padding: 1.5rem; /* Reduce padding */
+  }
+
+  .top-bar {
+    flex-direction: column; /* Logo y botones en columna */
+    align-items: center;
+    gap: 0.8rem; /* Espacio entre elementos */
+  }
+
+  .auth-buttons {
+    justify-content: center; /* Centrado horizontal */
+    width: 100%;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo h1 .logo + .header-left h1 {
+    font-size: 1.3rem;
+    text-align: center;
+  }
+  .auth-buttons {
+    flex-direction: column;
+    width: 90%;
+    gap: 0.6rem;
+  }
+
+  .btn {
+    width: 100%; /* Los botones ocupan casi todo el ancho en móviles */
+    text-align: center;
+  }
+
+  .logo-container img {
+    width: 90px;
+  }
+
+  .logo-container h1 {
+    font-size: 1.3rem;
+  }
+}

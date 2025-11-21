@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" href="Images/icono-32x32.png" type="img/png">
+  <link rel="stylesheet" href="CSS/agendamiento.css">
+  <title>CitaFácil - Agendamiento</title>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="top-bar">
+      <div class="logo-container">
+        <img src="Images/LogoCitaFacilOficial-sin-fondo.png" alt="Logo CitaFácil"> 
+        <h1>CitaFácil</h1>
+      </div>
+      <div class="auth-buttons">
+        <a href="#" id="btnInicio" class="btn btn-outline">Inicio</a>
+        <a href="perfil.html" class="btn btn-outline">Perfil</a>
+        <a href="#" id="btnCerrarSesion" class="btn btn-primary">Cerrar Sesión</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav>
+    <ul>
+      <li><a href="#">Afíliate aquí</a></li>
+      <li><a href="#">Estados de cuenta</a></li>
+      <li><a href="#">Pagos en línea</a></li>
+      <li><a href="#">Novedades</a></li>
+      <li><a href="#">Preguntas frecuentes</a></li>
+      <li><a href="#">Normatividad</a></li>
+      <li><a href="#">Mapa del sitio</a></li>
+      <li><a href="#">Contáctenos</a></li>
+    </ul>
+  </nav>
+
+  <!-- FORMULARIO -->
+  <main>
+    <section class="form-citas">
+      <h2>Agendar Cita Médica</h2>
+      <form id="formCita">
+        <div class="form-group">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" required>
+        </div>
+
+        <div class="form-group">
+          <label for="tipoDocumento">Tipo de documento</label>
+          <select id="tipoDocumento" name="tipoDocumento" required>
+            <option value="">-- Seleccione --</option>
+            <option value="CC">Cédula de Ciudadanía</option>
+            <option value="TI">Tarjeta de Identidad</option>
+            <option value="RC">Registro Civil</option>
+            <option value="CE">Cédula de Extranjería</option>
+            <option value="PA">Pasaporte</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="documento">Número de documento</label>
+          <input type="text" id="documento" name="documento" required>
+        </div>
+
+        <div class="form-group">
+          <label for="eps">Seleccionar EPS</label>
+          <select id="eps" name="eps" required>
+            <option value="">-- Seleccione --</option>
+            <option value="Nueva EPS">Nueva EPS</option>
+            <option value="Sanitas">EPS Sanitas</option>
+            <option value="Famisanar">Famisanar</option>
+            <option value="Compensar">Compensar EPS</option>
+            <option value="Salud Total">Salud Total</option>
+            <option value="Coosalud">Coosalud EPS-S</option>
+            <option value="Sura">EPS Sura</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="especialidad">Especialidad médica</label>
+          <select id="especialidad" name="especialidad" required>
+            <option value="">-- Seleccione --</option>
+            <option value="Medicina General">Medicina General</option>
+            <option value="Odontología">Odontología</option>
+            <option value="Pediatría">Pediatría</option>
+            <option value="Ginecología">Ginecología</option>
+            <option value="Oftalmología">Oftalmología</option>
+            <option value="Dermatología">Dermatología</option>
+            <option value="Psicología">Psicología</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="fecha">Fecha de la cita</label>
+          <input type="date" id="fecha" name="fecha" required>
+        </div>
+
+        <div class="form-group">
+          <label for="hora">Hora de la cita</label>
+          <input type="time" id="hora" name="hora" required>
+        </div>
+
+        <div class="form-group">
+          <label for="modalidad">Modalidad</label>
+          <select id="modalidad" name="modalidad" required>
+            <option value="">-- Seleccione --</option>
+            <option value="Presencial">Presencial</option>
+            <option value="Teleconsulta">Teleconsulta</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="observaciones">Observaciones (opcional)</label>
+          <textarea id="observaciones" name="observaciones" rows="3"></textarea>
+        </div>
+
+        <button type="submit" class="btn-buscar">Solicitar cita</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 CitaFácil - Todos los derechos reservados</p>
+  </footer>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal" style="display:none;">
+    <div id="detallesCita" class="modal-content"></div>
+    <button id="cerrarModal" class="btn btn-primary">Cerrar</button>
+  </div>
+
+  <script src="JavaScript/agendamiento.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!-- ==================== login_admin.html ==================== -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CitaFácil - Login Administrativo</title>
+  <link rel="icon" href="Images/icono-32x32.png" type="img/png">
+  <link rel="stylesheet" href="CSS/login_admin.css">
+</head>
+<body>
+  <!-- Logos -->
+  <header class="container-logos">
+    <div class="tittle-group">
+        <h1 id="titulo-citafacil" class="visually-hidden">CitaFácil</h1>
+        <h2 id="subtitulo-panel">Panel Administrativo</h2>
+    </div>
+    <img src="Images/LogoCitaFacilOficial-sin-fondo.png" class="LogoCitaFacil" alt="Logo CitaFácil">
+    <img src="Images/LogoMinSalud.png" class="LogoMinSalud" alt="Logo del Ministerio de Salud">
+    <img src="Images/Vigilado SuperSalud.png" class="LogoMinSalud" alt="Logo Superintendencia de Salud">
+  </header>
+
+  <!-- Contenedor principal -->
+  <main class="container">
+    <!-- Iniciar sesión -->
+    <section class="container-form sign-in-form">
+      <form class="sign-in" id="form-login-admin" autocomplete="off" aria-label="Formulario de inicio de sesión administrativo">
+        <h2>Iniciar sesión</h2>
+
+        <div class="social-networks">
+          <ion-icon name="logo-whatsapp"></ion-icon>
+          <ion-icon name="call-outline"></ion-icon>
+          <ion-icon name="mail-outline"></ion-icon>
+        </div>
+
+        <h2>Inicie sesión con su correo y contraseña</h2>
+
+        <div class="container-input">
+          <label for="login-email">Correo electrónico</label>
+          <ion-icon name="mail-outline"></ion-icon>
+          <input id="login-email" type="email" name="correo" placeholder="Correo" required autocomplete="email">
+        </div>
+
+        <div class="container-input">
+          <label for="login-password">Contraseña</label>
+          <ion-icon name="lock-closed-outline"></ion-icon>
+          <input id="login-password" type="password" name="contraseña" placeholder="Contraseña" required autocomplete="current-password" minlength="10">
+        </div>
+
+        <div class="container-input">
+          <label for="login-rol">Rol</label>
+          <ion-icon name="person-outline"></ion-icon>
+          <select id="login-rol" name="rol" required>
+            <option value="">Seleccione su rol</option>
+            <option value="admin">Personal Administrativo</option>
+            <option value="doctor">Doctor</option>
+          </select>
+        </div>
+
+        <p class="forgot-password">
+          <a href="forgot-password.html">¿Olvidaste tu contraseña?</a>
+        </p>
+
+        <button class="button" type="submit" id="button-Login">Iniciar Sesión</button>
+      </form>
+    </section>
+
+    <!-- Registro -->
+    <section class="container-form sign-up-form">
+      <form class="sign-up" id="form-register-admin" autocomplete="off" aria-label="Formulario de registro administrativo">
+        <h2>Registrarse</h2>
+
+        <div class="social-networks">
+          <ion-icon name="logo-whatsapp"></ion-icon>
+          <ion-icon name="call-outline"></ion-icon>
+          <ion-icon name="mail-outline"></ion-icon>
+        </div>
+
+        <h2>Use su correo electrónico para registrarse</h2>
+
+        <div class="container-input">
+          <label for="register-name">Nombre completo</label>
+          <ion-icon name="person-outline"></ion-icon>
+          <input id="register-name" type="text" name="nombre" placeholder="Nombre completo" required>
+        </div>
+
+        <div class="container-input">
+          <label for="register-email">Correo electrónico</label>
+          <ion-icon name="mail-outline"></ion-icon>
+          <input id="register-email" type="email" name="correo" placeholder="Correo" required>
+        </div>
+
+        <div class="container-input">
+          <label for="register-password">Contraseña</label>
+          <ion-icon name="lock-closed-outline"></ion-icon>
+          <input id="register-password" type="password" name="contraseña" placeholder="Contraseña" required minlength="10">
+        </div>
+
+        <div class="container-input">
+          <label for="register-rol">Rol</label>
+          <ion-icon name="briefcase-outline"></ion-icon>
+          <select id="register-rol" name="rol" required>
+            <option value="">Seleccione su rol</option>
+            <option value="admin">Personal Administrativo</option>
+            <option value="doctor">Doctor</option>
+          </select>
+        </div>
+
+        <button class="button" id="button-Register" type="submit">Registrarse</button>
+        <div></div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Volver al login normal -->
+  <div class="admin-login-section">
+    <p>¿Deseas volver al acceso de pacientes?</p>
+    <button type="button" class="button-admin" onclick="window.location.href='login.html'">
+      Volver a inicio de sesión general
+    </button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="JavaScript/login_admin.js" defer></script>
+  <script>
+    // Esto se ejecuta cuando se abre el login
+    window.addEventListener("DOMContentLoaded", () => {
+        // Limpia campos si quedaron valores del navegador
+        document.getElementById("login-email").value = "";
+    });
+  </script>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

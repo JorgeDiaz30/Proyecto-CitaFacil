@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CitaFácil - Panel del Doctor</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="Images/icono-32x32.png" type="image/png">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="CSS/dashboard_doctor.css" />
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="logo-container">
+      <img src="Images/LogoCitaFacilOficial-sin-fondo.png" alt="Logo CitaFácil" class="logo" />
+      <h1 class="titulo-dashboard">Panel del Doctor</h1>
+    </div>
+
+    <nav>
+      <button id="agendaBtn">Mi Agenda</button>
+      <button id="pacientesBtn">Mis Pacientes</button>
+      <button id="perfilBtn">Mi Perfil</button>
+      <button class="logout" id="logoutBtn">Cerrar sesión</button>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main>
+    <!-- === PANEL AGENDA === -->
+    <section id="agendaPanel" class="panel active">
+      <h2>Mi Agenda</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Fecha</th>
+            <th>Hora</th>
+            <th>Paciente</th>
+            <th>Motivo</th>
+            <th>Estado</th>
+          </tr>
+        </thead>
+        <tbody id="agendaTableBody"></tbody>
+      </table>
+    </section>
+
+    <!-- === PANEL PACIENTES === -->
+    <section id="pacientesPanel" class="panel">
+      <h2>Mis Pacientes</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Edad</th>
+            <th>Última cita</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="pacientesTableBody"></tbody>
+      </table>
+    </section>
+
+    <!-- === PANEL PERFIL === -->
+    <section id="perfilPanel" class="panel">
+      <h2>Mi Perfil</h2>
+
+      <form id="perfilForm" class="perfil-form">
+        <div class="form-group">
+          <label>Nombre:</label>
+          <input type="text" id="nombreDoctor" readonly>
+        </div>
+
+        <div class="form-group">
+          <label>Especialidad:</label>
+          <input type="text" id="especialidadDoctor" readonly>
+        </div>
+
+        <div class="form-group">
+          <label>Correo:</label>
+          <input type="email" id="correoDoctor" readonly>
+        </div>
+
+        <div class="form-group">
+          <label>Horario de atención:</label>
+          <input type="text" id="horarioDoctor" readonly>
+        </div>
+
+        <!-- Botones -->
+        <div class="perfil-botones">
+          <button type="button" id="editarPerfil">✏️ Editar</button>
+          <button type="button" id="guardarPerfil" style="display:none;">💾 Guardar</button>
+          <button type="button" id="cancelarEdicion" style="display:none;">❌ Cancelar</button>
+        </div>
+
+        <!-- Mensaje de estado -->
+        <p id="mensajePerfil" class="mensaje-perfil"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 CitaFácil | Plataforma de gestión médica</p>
+  </footer>
+
+  <!-- Script -->
+  <script src="./JavaScript/dashboard_doctor.js" defer></script>
+</body>
+</html>

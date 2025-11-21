@@ -1,0 +1,319 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap');
+
+/* === RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* === HEADER === */
+header {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-container h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #3AB397;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0; /* quita márgenes que desalineen */
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.logo-container h1:hover {
+  transform: scale(1.05);
+}
+
+.LogoCitaFacil {
+  width: 100px; /* tamaño inicial en desktop */
+  max-width: 100%; /* nunca se salga del contenedor */
+  height: auto; /* mantiene proporción */
+}
+
+header h1 {
+  font-size: 2rem;  /* más grande */
+  font-weight: 700; /* más grueso */
+  color: #3AB397; /* color verde vibrante */
+  text-transform: uppercase;  /* mantiene mayúsculas */
+  letter-spacing: 2px; /* espaciado entre letras */
+  margin-left: 10px; /* separación del logo */
+  text-shadow: 1px 1px 3px rgba(0,0,0,2); /* sombra sutil */
+  transition: transform 0.3s ease;
+}
+
+header h1:hover {
+  transform: scale(1.02); /* cambia a azul al pasar el mouse */
+}
+
+.header-left, .header-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Botones del header */
+.btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 25px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* Botón outline */
+.btn-outline {
+  border: 1.5px solid #005baa;
+  color: #005baa;
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: #3AB397;
+  color: white;
+  border-color: #3AB397;
+}
+
+/* Botón primario */
+.btn-primary {
+  background: #3AB397;
+  color: #005baa;
+  border: 1.5px solid #005baa;
+}
+
+.btn-primary:hover {
+  background: white;
+  color: #005baa;
+  border-color: #3AB397;
+}
+
+/* === CONTENIDO PRINCIPAL === */
+main {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Sección bienvenida */
+.bienvenida {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.bienvenida h2 {
+  color: #005baa;
+  font-size: 1.8rem;
+  animation: fadeInDown 0.8s ease;
+}
+
+/* Perfil del usuario */
+.perfil-usuario {
+  margin-bottom: 2.5rem;
+}
+
+.perfil-usuario h3 {
+  color: #3AB397;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.perfil-usuario .datos p {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.perfil-usuario .datos strong {
+  color: #005baa;
+}
+
+/* Citas médicas */
+.citas {
+  margin-bottom: 2.5rem;
+}
+
+.citas h3 {
+  color: #3AB397;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.tarjeta {
+  background: #f0f8ff;
+  border-left: 5px solid #3AB397;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  transition: transform 0.2s ease;
+}
+
+.tarjeta:hover {
+  transform: translateY(-3px);
+}
+
+/* Sedes */
+.sedes h3 {
+  color: #3AB397;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.sedes ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.sedes li {
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.sedes li:last-child {
+  border-bottom: none;
+}
+
+/* Botón cerrar sesión */
+.btn.cerrar {
+  display: block;
+  width: fit-content;
+  margin: 2rem auto 0;
+  background-color: #005baa;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 0.7rem 1.8rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn.cerrar:hover {
+  background-color: #3AB397;
+}
+
+/* === FOOTER === */
+footer {
+  background-color: #3AB397;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  margin-top: 40px;
+}
+
+footer .footer-links {
+  margin: 10px 0;
+}
+
+footer .footer-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+footer .redes {
+  margin-top: 10px;
+}
+
+footer .redes a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+/* === ANIMACIONES === */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === RESPONSIVE  PARA TABLETS === */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.6rem;
+  }
+  .btn{
+    padding: 0.5rem;
+    font-size: 0.8rem;
+  }
+  main {
+    padding: 1.5rem;
+  }
+  .bienvenida h2 {
+    font-size: 1.5rem;
+  }
+  .tarjeta {
+    padding: 1rem;
+  }
+  .LogoCitaFacil {
+    width: 120px;
+  }
+}
+
+/* RESPONSIVE PARA MÓVILES */
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.3rem;
+    text-align: center;
+  }
+  .LogoCitaFacil {
+    width: 90px;
+  }
+  header {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    height: auto;
+  }
+  .header-left, .header-right {
+    justify-content: center;
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.75rem;
+  }
+}
+
+

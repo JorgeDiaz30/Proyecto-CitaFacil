@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CitaFácil - Inicio</title>
+  <link rel="icon" href="Images/icono-32x32.png" type="img/png">
+  <link rel="stylesheet" href="CSS/inicio.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="auth-title">
+      <div class="auth-buttons">
+          <a id="btn-registrar" class="btn btn-outline">Registrarme</a>
+          <a id="btn-ingresar" class="btn btn-primary">Ingresar</a>
+      </div>
+      <h1>CitaFácil</h1>
+    </div>
+    <button class="menu-btn" onclick="openMenu()">☰</button>
+  </header>
+
+  <!-- Sidebar -->
+  <div id="mySidebar" class="sidebar">
+    <span class="closebtn" onclick="closeMenu()">×</span>
+    <a href="#">Términos y condiciones</a>
+    <a href="#">Novedades</a>
+    <a href="#">Preguntas frecuentes</a>
+    <a href="#">Normatividad</a>
+    <a href="#">Mapa del sitio</a>
+    <a href="#">Redes sociales</a>
+    <a href="#">Contactos</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="slider">
+        <div class="slides">
+            <img src="./Images/Imagen1.jpg" alt="1magen 1">
+            <img src="./Images/imagen2.jpg" alt="1magen 2">
+            <img src="./Images/imagen3.jpeg" alt="1magen 3">
+            <img src="./Images/imagen4.webp" alt="1magen 4">
+            <img src="./Images/imagen5.jpg" alt="1magen 5">  
+        </div>
+    </div>
+
+
+    <div class="hero-content">
+      <h2>Tu salud, a un clic de distancia</h2>
+      <p>Agendar tus citas médicas nunca fue tan fácil.</p>
+      <button id="btn-agendar" class="btn-principal">Agendar cita</button>
+    </div>
+  </section>
+
+  <!-- Beneficios -->
+  <section class="beneficios">
+    <img class="hero-logo" src="./Images/LogoCitaFacilOficial-sin-fondo.png" alt="Logo CitaFácil">
+    <h2>¡Porqué tu salud nos importa!</h2>
+    <div class="beneficios-grid">
+      <div class="beneficio">
+        <span>🕒</span>
+        <h3>Rapidez</h3>
+        <p>Agenda en minutos sin filas ni llamadas.</p>
+      </div>
+      <div class="beneficio">
+        <span>📱</span>
+        <h3>Accesibilidad</h3>
+        <p>Disponible en cualquier dispositivo.</p>
+      </div>
+      <div class="beneficio">
+        <span>✅</span>
+        <h3>Confianza</h3>
+        <p>Respaldado por MinSalud y Supersalud.</p>
+      </div>
+      <div class="beneficio">
+        <span>🔒</span>
+        <h3>Seguridad</h3>
+        <p>Tus datos siempre protegidos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Novedades -->
+  <section class="novedades">
+    <h2>Últimas Novedades</h2>
+    <div class="novedades-grid">
+      <div class="card">
+        <h3>Campaña de Vacunación</h3>
+        <p>Infórmate sobre las jornadas de vacunación disponibles en tu ciudad.</p>
+      </div>
+      <div class="card">
+        <h3>Prevención</h3>
+        <p>Consejos prácticos para cuidar tu salud en el día a día.</p>
+      </div>
+      <div class="card">
+        <h3>Telemedicina</h3>
+        <p>Próximamente podrás acceder a consultas en línea desde la plataforma.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Logos institucionales -->
+  <section class="logos-institucionales">
+    <h2>Respaldado por</h2>
+    <div class="logos">
+      <img src="Images/LogoMinSalud.png" alt="Ministerio de Salud">
+      <img src="Images/Vigilado SuperSalud.png" alt="Vigilado Supersalud">
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 CitaFácil. Todos los derechos reservados.</p>
+    <div class="footer-links">
+      <a href="#">Política de privacidad</a> |
+      <a href="#">Términos de uso</a>
+    </div>
+    <div class="redes">
+      <a href="#">Facebook</a> |
+      <a href="#">Twitter</a> |
+      <a href="#">Instagram</a>
+    </div>
+  </footer>
+  <script src="JavaScript/inicio.js"></script>
+</body>
+</html>

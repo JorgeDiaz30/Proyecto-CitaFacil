@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CitaFácil Dashboard</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="Images/icono-32x32.png" type="image/png">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="CSS/dashboard.css" />
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="logo-container">
+      <img src="Images/LogoCitaFacilOficial-sin-fondo.png" alt="Logo CitaFácil" class="logo" />
+      <h1 class="titulo-dashboard">CitaFácil Dashboard</h1>
+    </div>
+
+    <nav>
+      <button id="pacientesBtn">Pacientes</button>
+      <button id="citasBtn">Citas</button>
+      <button id="doctoresBtn">Doctores</button>
+      <button class="logout" id="logoutBtn">Cerrar sesión</button>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+    <!-- Panel Pacientes -->
+    <section id="pacientesPanel" class="panel active">
+      <h2>Gestión de Pacientes</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Edad</th>
+            <th>Correo</th>
+            <th>Teléfono</th>
+          </tr>
+        </thead>
+        <tbody id="pacientesTableBody"></tbody>
+      </table>
+    </section>
+
+    <!-- Panel Citas -->
+    <section id="citasPanel" class="panel">
+      <h2>Gestión de Citas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Paciente</th>
+            <th>Doctor</th>
+            <th>Fecha</th>
+            <th>Estado</th>
+          </tr>
+        </thead>
+        <tbody id="citasTableBody"></tbody>
+      </table>
+    </section>
+
+    <!-- Panel Doctores -->
+    <section id="doctoresPanel" class="panel">
+      <h2>Gestión de Doctores</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Especialidad</th>
+            <th>Correo</th>
+          </tr>
+        </thead>
+        <tbody id="doctoresTableBody"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 CitaFácil | Plataforma de gestión médica</p>
+  </footer>
+
+  <!-- Script -->
+  <script src="./JavaScript/dashboard.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,290 @@
+/* ============================================================  
+   CitaFácil Dashboard - Estilo principal  
+============================================================ */
+
+/* ===== Reset general ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Estructura base ===== */
+body {
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  background-color: #f7f9f9;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Header ===== */
+header {
+  background-color: #3AB397;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 15px 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.logo {
+  background-color: white;
+  border-radius: 40%;
+  padding: 1px;
+  height: 90px;
+  max-height: 160px;
+  width: auto;
+  filter: drop-shadow(0 3px rgba(0, 0, 0, 0.6));
+  transition: transform 0.3s ease, filter 0.3s ease;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.4);
+}
+
+.logo:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 5px 8px rgba(0, 0, 0, 0.6));
+}
+
+.titulo-dashboard {
+  font-size: 2rem;
+  font-weight: 800;
+  padding: 0 0 0 50px;
+  color: #3AB397;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.10);
+  animation: fadeInDown 1s ease;
+  font-family: "Montserrat", sans-serif;
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.titulo-dashboard:hover {
+  transform: scale(1.05);
+  color: #2e8b77;
+}
+
+/* ===== Navegación ===== */
+nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+nav button {
+  background-color: white;
+  color: #3AB397;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.9);
+}
+
+nav button:hover {
+  background-color: #3AB370;
+  color: white;
+  transform: translateY(-2px);
+}
+
+nav button.logout {
+  background-color: #ff6b6a;
+  color: white;
+}
+
+nav button.logout:hover {
+  background-color: #e9534f;
+}
+
+/* ===== Contenido principal ===== */
+main {
+  flex: 1;
+  padding: 25px;
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  overflow-x: hidden;
+}
+
+.panel {
+  display: none;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  word-wrap: break-word;
+  animation: fadeIn 0.4s ease;
+}
+
+.panel.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Estilo del título principal tipo "Cita Fácil" ===== */
+.titulo-dashboard {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #3AB397;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+  animation: fadeInDown 1s ease;
+  font-family: "Montserrat", sans-serif;
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.titulo-dashboard:hover {
+  transform: scale(1.05);
+  color: #2e8b77; /* Un tono más oscuro de verde para dar efecto */
+}
+
+/* Animación de aparición tipo inicio */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.panel h2 {
+  color: #3AB397;
+  margin-bottom: 15px;
+  font-size: 1.4em;
+  text-align: center;
+}
+
+/* ===== Contenedor de tabla ===== */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  display: flex;
+  justify-content: center;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+/* ===== Tablas ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  table-layout: fixed;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  margin: 0 auto;
+  min-width: 360px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+thead {
+  background-color: #42c8aa;
+  color: white;
+}
+
+th, td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+tbody tr:hover {
+  background-color: #e6f7f7;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #3AB397;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: auto;
+  font-size: 0.9em;
+}
+
+
+
+/* ===== Responsividad ===== */
+@media (max-width: 992px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  .logo {
+    height: 80px;
+  }
+
+  .titulo-dashboard {
+    font-size: 1.5em;
+  }
+}
+
+@media (max-width: 600px) {
+  nav button {
+    padding: 8px 12px;
+    font-size: 0.9em;
+  }
+
+  .table-container {
+    justify-content: center;
+    padding: 0 6px;
+  }
+
+  table {
+    min-width: 340px;
+  }
+
+  th, td {
+    padding: 6px 3px;
+    font-size: 0.8em;
+  }
+
+  .panel {
+    padding: 12px;
+    margin: 4px;
+  }
+
+  footer {
+    font-size: 0.8em;
+  }
+}
